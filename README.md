@@ -72,53 +72,16 @@ Choose R1 = 1kΩ, Rf=10kΩ
 6.	Practical output & theoretical calculation should be approximately equal.
 7.	Plot the graph of the input wave versus output wave for any one practical case.
  
-**PIN DIAGRAM:**
-<img width="1420" height="829" alt="image" src="https://github.com/user-attachments/assets/358fe65e-be7d-4a50-b3da-dda21b40fbac" />
+<img width="1600" height="900" alt="WhatsApp Image 2027-01-02 at 8 15 42 AM" src="https://github.com/user-attachments/assets/b341aa7c-66dd-4bd5-b08a-82d44b2cc253" />
+<img width="900" height="1600" alt="WhatsApp Image 2027-01-02 at 8 15 58 AM" src="https://github.com/user-attachments/assets/ea8bcbca-1bb1-47a2-8703-0ae53417ec51" />
+<img width="900" height="1600" alt="WhatsApp Image 2027-01-02 at 8 16 06 AM" src="https://github.com/user-attachments/assets/f6ff822e-a88d-45dd-98d0-6e8dff218094" />
+<img width="900" height="1600" alt="WhatsApp Image 2027-01-02 at 8 16 17 AM" src="https://github.com/user-attachments/assets/be88ece6-347d-4261-8521-1ef031603786" />
+<img width="900" height="1600" alt="WhatsApp Image 2027-01-02 at 8 16 21 AM" src="https://github.com/user-attachments/assets/a779f45a-5828-4566-9409-807175115032" />
+<img width="900" height="1600" alt="WhatsApp Image 2027-01-02 at 8 16 27 AM" src="https://github.com/user-attachments/assets/fbf7bfe3-2725-444f-963e-33c364bf4016" />
+<img width="900" height="1600" alt="WhatsApp Image 2027-01-02 at 8 16 33 AM" src="https://github.com/user-attachments/assets/fc4b6ce1-5dbc-429b-ba99-a618c7faac51" />
 
-**INVERTING AMPLIFIER:**
-  **CIRCUIT DIAGRAM**
-<img width="1480" height="1080" alt="image" src="https://github.com/user-attachments/assets/df5a286d-319c-44d5-80ed-bc0a15f13cd7" />
 
-  **MODEL GRAPH:**
-<img width="1600" height="1411" alt="image" src="https://github.com/user-attachments/assets/e34f9490-0e86-4bb3-8c25-f545d442bb78" />
 
-  **TABULATION:**
- <img width="1600" height="456" alt="image" src="https://github.com/user-attachments/assets/b73bcbf2-700d-42d9-93cd-56f3399f9ded" />
-
-**MODEL CALCULATION:**
-<img width="1599" height="575" alt="image" src="https://github.com/user-attachments/assets/ffbac770-2b8f-4183-9d30-1b8aa051cef7" />
-
-**Graph:**
-<img width="700" alt="exp1-graph-inverting" src="exp1-graph-inverting.jpg" />
-
-**NON INVERTING AMPLIFIER:**
-  **CIRCUIT DIAGRAM**
-<img width="1363" height="1080" alt="image" src="https://github.com/user-attachments/assets/ab15571e-7c8a-4c57-9d98-fa2ff91083e9" />
-
-  **MODEL GRAPH:**
-<img width="1399" height="865" alt="image" src="https://github.com/user-attachments/assets/203c72ab-e0a2-4a46-8b5b-7dda70294028" />
-
-  **TABULATION:**
-<img width="1490" height="404" alt="image" src="https://github.com/user-attachments/assets/6ddfc734-dfb6-4bc1-b5f3-287dbb495085" />
-<img width="1600" height="336" alt="image" src="https://github.com/user-attachments/assets/92704498-c6e1-462d-8a20-d45e636038e3" />
-
-**Graph:**
-<img width="700" alt="exp1-graph-noninverting" src="exp1-graph-noninverting.jpg" />
-
-  **DIFFERENTIAL AMPLIFIER:**
-  **CIRCUIT DIAGRAM**
-<img width="1383" height="1022" alt="image" src="https://github.com/user-attachments/assets/76bbbcc1-5e01-4e16-9831-c5e3f7d4b7a6" />
-
-  **MODEL GRAPH:**
-<img width="1600" height="1359" alt="image" src="https://github.com/user-attachments/assets/ee0b1902-39ca-40c3-9a8b-9eff16d3a6e4" />
-
-  **TABULATION:**
-<img width="1414" height="637" alt="image" src="https://github.com/user-attachments/assets/0435a59e-9171-4c32-bd9c-13f78e04fa2a" />
-<img width="1450" height="583" alt="image" src="https://github.com/user-attachments/assets/98bc5963-7183-4c08-aff8-fce6a2aee297" />
-
-**Graph:**
-
-<img width="700" alt="differential graph" src="image.png" />
 
 
 **LT-SPICE Tool:PROCEDURE:**
